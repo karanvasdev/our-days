@@ -2,29 +2,38 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Daytime — warm, calm capture mood */
+/*
+  EMBER PALETTE
+  Token names are historical (sage/dusty/terra) — their roles are:
+    --sage  → PRIMARY  (copper): main actions, selected states
+    --dusty → SECONDARY (taupe): links, secondary labels
+    --terra → ACCENT   (ember): the reveal CTA, errors, "today" ring
+  Contrast: body text ≥ 12:1 in both modes (WCAG AAA).
+*/
+
+/* Daytime — bone white, warm black, copper */
 :root,
 [data-theme="day"] {
-  --bg: 250 248 245;        /* #FAF8F5 */
+  --bg: 247 244 239;        /* #F7F4EF bone */
   --surface: 255 255 255;
-  --ink: 47 47 47;          /* #2F2F2F */
-  --muted: 129 124 116;
-  --sage: 122 158 139;      /* #7A9E8B */
-  --dusty: 109 136 168;     /* #6D88A8 */
-  --terra: 201 138 106;     /* #C98A6A */
-  --line: 233 229 222;
+  --ink: 28 25 23;          /* #1C1917 warm black */
+  --muted: 120 113 108;     /* #78716C stone */
+  --sage: 194 112 61;       /* #C2703D copper */
+  --dusty: 140 111 90;      /* #8C6F5A taupe */
+  --terra: 168 81 56;       /* #A85138 burnt sienna */
+  --line: 232 226 217;      /* #E8E2D9 */
 }
 
-/* Evening — deep navy reveal mood */
+/* Evening — warm charcoal, glowing amber */
 [data-theme="night"] {
-  --bg: 17 24 39;           /* deep navy */
-  --surface: 28 38 58;
-  --ink: 233 231 226;
-  --muted: 148 155 172;
-  --sage: 143 180 161;
-  --dusty: 140 166 198;
-  --terra: 222 158 126;
-  --line: 45 57 80;
+  --bg: 23 19 15;           /* #17130F warm charcoal */
+  --surface: 34 28 22;      /* #221C16 */
+  --ink: 237 231 222;       /* #EDE7DE */
+  --muted: 168 158 145;     /* #A89E91 */
+  --sage: 224 154 98;       /* #E09A62 glowing amber */
+  --dusty: 183 156 133;     /* #B79C85 light taupe */
+  --terra: 224 118 79;      /* #E0764F ember */
+  --line: 58 49 40;         /* #3A3128 */
 }
 
 html {
