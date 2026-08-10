@@ -93,7 +93,7 @@ export default function OnboardingPage() {
         <input
           value={name}
           onChange={(e) => setName(e.target.value)}
-          placeholder="e.g. Karan"
+          placeholder="e.g. Riona"
           className="mt-2 w-full rounded-2xl border border-line bg-surface px-5 py-4 text-lg outline-none focus:border-sage"
         />
 
